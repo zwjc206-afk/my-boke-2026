@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:46:07.767Z",
+  "generatedAt": "2026-12-02T18:55:51.346Z",
   "sources": [
     {
       "source": "OpenAI",
@@ -21,13 +21,73 @@
   "items": [
     {
       "source": "NVIDIA Blog",
+      "title": "NVIDIA AI 最新动态：模型能力与API应用",
+      "titleEn": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "date": "2026-12-02",
+      "summary": "NVIDIA 发布与「模型能力与API应用」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, sa",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg"
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI 最新动态：模型能力与API应用",
+      "titleEn": "Bringing dots to more people in ChatGPT",
+      "date": "2026-12-02",
+      "summary": "OpenAI 发布与「模型能力与API应用」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "image": "public/assets/images/news-openai.jpg"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA AI 最新动态：模型能力与API应用",
+      "titleEn": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "date": "2026-12-01",
+      "summary": "NVIDIA 发布与「模型能力与API应用」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software ",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA AI 最新动态：智能体与企业工作流",
+      "titleEn": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "date": "2026-12-01",
+      "summary": "NVIDIA 发布与「智能体与企业工作流」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for ev",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA AI 最新动态：智能体与企业工作流",
+      "titleEn": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "date": "2026-12-01",
+      "summary": "NVIDIA 发布与「智能体与企业工作流」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally av",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg"
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI 最新动态：网络安全与可信访问",
+      "titleEn": "OpenAI and AWS expand partnership at re:Invent",
+      "date": "2026-12-01",
+      "summary": "OpenAI 发布与「网络安全与可信访问」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "image": "public/assets/images/news-openai.jpg"
+    },
+    {
+      "source": "NVIDIA Blog",
       "title": "NVIDIA AI 最新动态：AI产业动态",
       "titleEn": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
       "date": "2026-12-01",
       "summary": "NVIDIA 发布与「AI产业动态」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
       "summaryEn": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, ",
       "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307.jpg"
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg"
     },
     {
       "source": "NVIDIA Blog",
@@ -78,66 +138,6 @@
       "summaryEn": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how t",
       "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg"
-    },
-    {
-      "source": "Google AI",
-      "title": "Google AI 最新动态：智能体与企业工作流",
-      "titleEn": "How agents are reshaping software engineering",
-      "date": "2026-11-30",
-      "summary": "Google AI 发布与「智能体与企业工作流」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
-    },
-    {
-      "source": "Google AI",
-      "title": "Google AI 最新动态：模型能力与API应用",
-      "titleEn": "We're rolling out a new model training control for Search Services History.",
-      "date": "2026-11-30",
-      "summary": "Google AI 发布与「模型能力与API应用」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Updat",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI 最新动态：智能体与企业工作流",
-      "titleEn": "Netomi unlocks the agentic web for the enterprise",
-      "date": "2026-11-30",
-      "summary": "OpenAI 发布与「智能体与企业工作流」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "image": "public/assets/images/news-openai.jpg"
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI 最新动态：AI产业动态",
-      "titleEn": "People must remain in control of the future",
-      "date": "2026-11-30",
-      "summary": "OpenAI 发布与「AI产业动态」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "image": "public/assets/images/news-openai.jpg"
-    },
-    {
-      "source": "Google AI",
-      "title": "Google AI 最新动态：模型能力与API应用",
-      "titleEn": "How Gemini is changing the game for Golden State's organization and fans.",
-      "date": "2026-11-24",
-      "summary": "Google AI 发布与「模型能力与API应用」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI 最新动态：模型能力与API应用",
-      "titleEn": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "date": "2026-11-24",
-      "summary": "OpenAI 发布与「模型能力与API应用」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "image": "public/assets/images/news-openai.jpg"
     }
   ]
 }
