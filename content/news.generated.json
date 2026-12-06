@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:59:17.161Z",
+  "generatedAt": "2026-12-06T04:39:50.357Z",
   "sources": [
     {
       "source": "OpenAI",
@@ -19,6 +19,16 @@
     }
   ],
   "items": [
+    {
+      "source": "OpenAI",
+      "title": "OpenAI 最新动态：AI产业动态",
+      "titleEn": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "date": "2026-12-05",
+      "summary": "OpenAI 发布与「AI产业动态」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which ",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": "public/assets/images/news-openai.jpg"
+    },
     {
       "source": "OpenAI",
       "title": "OpenAI 最新动态：模型能力与API应用",
@@ -115,7 +125,7 @@
       "titleEn": "Joint statement on transition to post-quantum cryptography",
       "date": "2026-12-02",
       "summary": "OpenAI 发布与「算力基础设施」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cr",
+      "summaryEn": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quan",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "image": "public/assets/images/news-openai.jpg"
     },
@@ -128,16 +138,6 @@
       "summaryEn": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, sa",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg"
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI 最新动态：模型能力与API应用",
-      "titleEn": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "date": "2026-12-02",
-      "summary": "OpenAI 发布与「模型能力与API应用」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the u",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "image": "public/assets/images/news-openai.jpg"
     }
   ]
 }
