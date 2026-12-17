@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:28:44.045Z",
+  "generatedAt": "2026-12-17T03:46:14.877Z",
   "sources": [
     {
       "source": "OpenAI",
@@ -20,6 +20,16 @@
   ],
   "items": [
     {
+      "source": "Google AI",
+      "title": "Google AI 最新动态：网络安全与可信访问",
+      "titleEn": "Advancing frontier cyber defense with Gemini Titanium",
+      "date": "2026-12-16",
+      "summary": "Google AI 发布与「网络安全与可信访问」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
+    },
+    {
       "source": "OpenAI",
       "title": "OpenAI 最新动态：模型能力与API应用",
       "titleEn": "How Deutsche Telekom turns conversation into connection",
@@ -28,6 +38,16 @@
       "summaryEn": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers an",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "image": "public/assets/images/news-openai.jpg"
+    },
+    {
+      "source": "Microsoft AI",
+      "title": "Microsoft AI 最新动态：算力基础设施",
+      "titleEn": "This is HR&#8217;s moment: Why Chief People Officers need to lead",
+      "date": "2026-12-15",
+      "summary": "Microsoft AI 发布与「算力基础设施」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
+      "summaryEn": "AI is changing how people and organizations work, creating opportunities for HR leadership. Explore Microsoft's new guide to frontier transf",
+      "url": "https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050",
+      "image": "public/assets/images/news-microsoft.jpg"
     },
     {
       "source": "OpenAI",
@@ -118,26 +138,6 @@
       "summaryEn": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "url": "https://openai.com/index/meet-skydive",
       "image": "public/assets/images/news-openai.jpg"
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI 最新动态：智能体与企业工作流",
-      "titleEn": "Is insurance the answer?",
-      "date": "2026-12-14",
-      "summary": "OpenAI 发布与「智能体与企业工作流」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research ",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "image": "public/assets/images/news-openai.jpg"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA AI 最新动态：智能体与企业工作流",
-      "titleEn": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "date": "2026-12-14",
-      "summary": "NVIDIA 发布与「智能体与企业工作流」相关的新进展。对企业客户的价值在于：判断AI能力如何进入产品、流程、内容生产和经营决策，而不是停留在工具尝鲜。",
-      "summaryEn": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniqu",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "image": "public/assets/images/news-nvidia.jpg"
     }
   ]
 }
